@@ -138,6 +138,7 @@ h2 { margin-bottom: 0; font-size: clamp(3.3rem, 6.2vw, 6.3rem); text-transform: 
 }
 
 body.color-preview {
+  padding-top: 72px;
   min-height: 100svh;
   overflow-x: hidden;
   overflow-y: auto;
@@ -175,6 +176,7 @@ body.color-preview .hero .button {
 }
 
 body.color-preview .site-nav .nav-cta { background: #1a2a4b; }
+body.color-preview .site-nav a[aria-current="page"] { color: #1a2a4b; font-weight: 800; text-decoration: underline; text-underline-offset: .35em; }
 body.color-preview .menu-toggle { color: #1a2a4b; }
 body.color-preview { scroll-padding-top: 0; }
 
@@ -350,6 +352,7 @@ body.color-preview .team-caption {
 body.color-preview .chapter-content h2 {
   color: #1a2a4b;
   -webkit-text-stroke: 0;
+  paint-order: stroke fill;
   text-shadow: none;
 }
 
@@ -358,12 +361,6 @@ body.color-preview .chapter-content h3 {
   -webkit-text-stroke: .75px #1a2a4b;
   paint-order: stroke fill;
   text-shadow: none;
-}
-
-body.color-preview .chapter-content .intro h2 span {
-  color: #1a2a4b;
-  -webkit-text-stroke: 0;
-  paint-order: stroke fill;
 }
 
 body.color-preview .teams-heading > div > p + p {
@@ -933,4 +930,10 @@ body.color-preview .hero h1 em {
     padding: .15rem;
     font-size: .78rem;
   }
+}
+
+body.color-preview .chapter-content h2,
+body.color-preview .chapter-content h2 em,
+body.color-preview .chapter-content h2 span {
+  color: #fff;
 }
